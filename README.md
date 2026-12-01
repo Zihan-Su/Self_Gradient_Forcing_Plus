@@ -33,6 +33,10 @@
 
 ## 🔥 News
 
+- **2026-11-26:** [BoschDreams-7V](https://arxiv.org/abs/2611.36334) reproduces the **writer–denoiser gradient conflict identified in our SGF+** in its seven-camera driving world model, and adapts **SGF+’s role-decoupling design** with separate writer and denoiser LoRA adapters to mitigate gradient conflict and improve long-horizon consistency.
+
+- **2026-11-23:** [SparkStreamer](https://sparkdiffusion-ar.github.io/#training) adopts **our SGF+** in its training pipeline, using **separate cache-writing and denoising LoRA/RoLA parameters** for streaming audio-video generation.
+
 - **2026-10-20**: We release our blog [Streaming Video Generation: Past and Future](https://zihan-su.github.io/blog/sgf-plus/index.html), tracing the evolution of autoregressive video generation. We hope it offers useful insights to the community.
 
 - **2026-10-9**: We release the code for reproducing the gradient-conflict phenomena observed at the SGF and teacher-forcing initialization checkpoints. See the [reproduction guide](https://github.com/Zihan-Su/Self_Gradient_Forcing_Plus/tree/main/gradient_conflict). In fact, beyond Wan2.1-1.3B, we have also observed this phenomenon in [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5).
