@@ -33,6 +33,8 @@
 
 ## 🔥 News
 
+- **2026-12-02:** [Native Autoregressive Video](https://arxiv.org/abs/2612.04334) puts two directions outlined in **our SGF+** into practice: **separating context-writing and denoising parameters during teacher-forcing pretraining** to avoid gradient conflict on shared weights, and **using a lightweight KV-cache writer** to limit parameter overhead.
+
 - **2026-11-26:** [BoschDreams-7V](https://arxiv.org/abs/2611.36334) reproduces the **writer–denoiser gradient conflict identified in our SGF+** in its seven-camera driving world model, and adapts **SGF+’s role-decoupling design** with separate writer and denoiser LoRA adapters to mitigate gradient conflict and improve long-horizon consistency.
 
 - **2026-11-23:** [SparkStreamer](https://sparkdiffusion-ar.github.io/#training) adopts **our SGF+** in its training pipeline, using **separate cache-writing and denoising LoRA/RoLA parameters** for streaming audio-video generation.
